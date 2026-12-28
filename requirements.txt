@@ -1,0 +1,3 @@
+# Core library is stdlib-only. These are only for benchmarks/plots.
+numpy>=1.24
+matplotlib>=3.6
